@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Shiksha AI",
+  "description": "A modern, AI-powered digital learning platform inspired by DIKSHA, featuring personalized learning paths, performance tracking, and doubt resolution.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
